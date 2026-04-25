@@ -1,0 +1,201 @@
+id,marque,modele,annee,prix_euro,kilometrage,energie,boite,finition,region
+1,Peugeot,208,2025,16980,7600,Essence,Manuelle,ALLURE,Albi (81000)
+2,Peugeot,208,2024,16980,7700,Essence,Manuelle,ALLURE,Albi (81000)
+3,Peugeot,208,2024,18450,10,Essence,Manuelle,ALLURE,Albi (81000)
+4,Peugeot,208,2023,13750,16400,Essence,Manuelle,ACTIVE PACK,Albi (81000)
+5,Peugeot,208,2025,18990,18929,Essence,Automatique,ALLURE,Albi (81000)
+6,Peugeot,208,2025,17950,0,Essence,Manuelle,ALLURE,Albi (81000)
+7,Peugeot,208,2025,18990,13213,Essence,Automatique,ALLURE,Albi (81000)
+8,Peugeot,208,2026,25980,10,Essence,Automatique,GT,Albi (81000)
+9,Peugeot,308 SW,2025,24990,13734,Essence,Automatique,GT,Béziers (34500)
+10,Peugeot,308,2024,24690,16800,Essence,Automatique,GT,Béziers (34500)
+11,Peugeot,308,2026,25990,10,Diesel,Automatique,STYLE,Béziers (34500)
+12,Peugeot,308,2024,24590,15000,Hybride,Automatique,GT,Béziers (34500)
+13,Renault,Clio V,2024,14999,9690,Essence,Manuelle,Non spécifiée,Seine-et-Marne (77)
+14,Renault,Clio V,2024,19999,38419,Essence,Manuelle,Non spécifiée,Seine-et-Marne (77)
+15,Renault,Clio V,2024,11980,13440,Essence,Manuelle,Non spécifiée,Seine-et-Marne (77)
+16,Renault,Clio V,2025,17488,18165,Hybride,Automatique,Non spécifiée,Paris (75)
+17,Renault,Clio V,2025,18990,22644,Essence,Manuelle,Non spécifiée,Paris (75)
+18,Renault,Clio V,2025,12990,19382,Hybride,Automatique,Non spécifiée,Yvelines (78)
+19,Renault,Clio V,2024,17200,39083,Essence,Manuelle,Non spécifiée,Yvelines (78)
+20,Renault,Clio V,2024,21700,188,Essence,Manuelle,Non spécifiée,Yvelines (78)
+21,Renault,Clio V,2025,16999,36251,Diesel,Manuelle,Evolution - 24,Non spécifiée
+22,Renault,Clio V,2024,17499,51286,Diesel,Manuelle,Evolution - 24,Laon (02000)
+23,Renault,Clio V,2025,18499,14000,Diesel,Manuelle,Evolution - 24,Laon (02000)
+24,Renault,Clio V,2024,15499,16447,Essence,Manuelle,Evolution,Dunkerque (59140)
+25,Renault,Clio V,2025,20499,8308,Hybride,Automatique,Evolution,Villeneuve-d'Ascq (59650)
+26,Renault,Clio V,2026,18390,10,Essence,Manuelle,Evolution,Non spécifiée
+27,Renault,Clio V,2025,18999,7343,Diesel,Manuelle,Evolution - 24,Charmeil (03)
+28,Renault,Clio V,2025,19999,10446,Diesel,Manuelle,Evolution - 24,Coquelles (62231)
+29,Renault,Clio V,2023,18254,2304,Hybride,Non spécifiée,Techno,Génicourt (95650)
+30,Renault,Clio V,2024,22422,6595,Hybride,Non spécifiée,Esprit Alpine,Marseille (13)
+31,Renault,Clio V,2023,13166,24179,Essence,Non spécifiée,Techno,Marcq-en-Barœul (59700)
+32,Peugeot,2008,2024,15900,5000,Essence,Manuelle,Active Pack,Région Parisienne
+33,Peugeot,2008,2024,18990,12000,Essence,Automatique,GT Line,Rhône-Alpes
+34,Peugeot,3008,2024,22900,18500,Diesel,Automatique,Allure,Nouvelle-Aquitaine
+35,Peugeot,508 SW,2024,29990,7500,Diesel,Automatique,GT Line,Île-de-France
+36,Peugeot,508,2025,31950,10,Hybride,Automatique,Allure,Auvergne-Rhône-Alpes
+37,Peugeot,2008,2024,18900,17200,Essence,Automatique,GT,Occitanie
+38,Renault,Megane E-Tech,2025,27990,1500,Electrique,Automatique,Iconic,Nouvelle-Aquitaine
+39,Renault,Captur,2024,17990,24800,Essence,Manuelle,Intens,Grand Est
+40,Renault,Captur,2025,23990,10,Hybride,Automatique,Esprit Alpine,PACA
+41,Renault,Talisman,2023,25990,45200,Diesel,Automatique,Initiale Paris,Hauts-de-France
+42,Renault,Clio V,2024,16390,10000,Essence,Manuelle,Techno,Normandie
+43,Renault,Clio V,2025,20490,5,Hybride,Automatique,Esprit Alpine,Pays de la Loire
+44,Citroen,C3,2024,14950,16500,Essence,Manuelle,You,Bretagne
+45,Citroen,C3,2025,18900,10,Hybride,Automatique,Max,Centre-Val de Loire
+46,Citroen,C4,2024,19990,22600,Essence,Automatique,Shine,Occitanie
+47,Citroen,C4,2025,25500,5,Electrique,Automatique,Shine Pack,Île-de-France
+48,Citroen,C5 Aircross,2024,27990,34500,Hybride,Automatique,Shine,Nouvelle-Aquitaine
+49,Citroen,C3,2024,17000,28000,Essence,Manuelle,Feel,PACA
+50,Citroen,C3,2025,19500,5000,Essence,Automatique,Feel Pack,Occitanie
+51,Citroen,C4,2024,21500,15000,Diesel,Automatique,Shine,Normandie
+52,Citroen,C4 X,2025,26990,10,Electrique,Automatique,Max,Île-de-France
+53,Citroen,C5 Aircross,2025,31990,20000,Diesel,Automatique,Rivoli,Auvergne-Rhône-Alpes
+54,Renault,Clio V,2025,20990,8000,Hybride,Automatique,Esprit Alpine,Pays de la Loire
+55,Renault,Megane E-Tech,2024,26490,12000,Electrique,Automatique,Equilibre,Nouvelle-Aquitaine
+56,Renault,Kangoo,2025,28990,100,Essence,Manuelle,Blue dCi,Grand Est
+57,Peugeot,208,2025,19990,11000,Hybride,Automatique,ALLURE,Occitanie
+58,Peugeot,308,2024,27500,18500,Hybride,Automatique,GT,PACA
+59,Peugeot,2008,2026,27980,0,Electrique,Automatique,GT,Normandie
+60,Citroen,C3,2024,16500,22500,Essence,Manuelle,You,Nouvelle-Aquitaine
+61,Renault,Clio V,2024,14500,32000,Diesel,Manuelle,Intens,Occitanie
+62,Renault,Clio V,2025,21000,5500,Essence,Automatique,R.S. Line,Île-de-France
+63,Renault,Clio V,2026,19500,0,Hybride,Automatique,Esprit Alpine,Auvergne-Rhône-Alpes
+64,Renault,Clio V,2023,12800,41000,Essence,Manuelle,Life,Normandie
+65,Renault,Clio V,2025,19900,9500,Diesel,Manuelle,Intens,PACA
+66,Renault,Clio V,2024,17990,18500,Hybride,Automatique,Zen,Grand Est
+67,Renault,Clio V,2025,22990,100,Essence,Automatique,R.S. Line,Paris (75)
+68,Renault,Clio V,2023,11900,54000,Diesel,Manuelle,Life,Occitanie
+69,Renault,Clio V,2026,21500,5000,Essence,Manuelle,Esprit Alpine,Centre-Val de Loire
+70,Renault,Clio V,2024,15990,28000,Hybride,Automatique,Zen,Nouvelle-Aquitaine
+71,Peugeot,208,2024,14500,25000,Diesel,Manuelle,Active,PACA
+72,Peugeot,208,2025,20990,3000,Essence,Automatique,GT,Île-de-France
+73,Peugeot,208,2026,24500,0,Hybride,Automatique,GT,Normandie
+74,Peugeot,208,2023,12500,49000,Essence,Manuelle,Access,Occitanie
+75,Peugeot,208,2025,17900,15000,Diesel,Manuelle,Allure,Grand Est
+76,Peugeot,208,2024,19990,10000,Hybride,Automatique,GT Line,Auvergne-Rhône-Alpes
+77,Peugeot,208,2025,23900,500,Essence,Automatique,GT,Paris (75)
+78,Peugeot,208,2023,13200,38000,Essence,Manuelle,Active,Nouvelle-Aquitaine
+79,Peugeot,208,2026,26900,0,Electrique,Automatique,GT,Bretagne
+80,Peugeot,208,2024,18900,12000,Essence,Manuelle,Allure,Centre-Val de Loire
+81,Citroen,C3,2025,15500,18000,Essence,Manuelle,Feel,Occitanie
+82,Citroen,C3,2026,18990,0,Hybride,Automatique,Max,Île-de-France
+83,Citroen,C3,2024,13900,45000,Diesel,Manuelle,You,PACA
+84,Citroen,C3,2025,20900,2000,Essence,Automatique,Shine,Normandie
+85,Citroen,C3,2023,11000,60000,Essence,Manuelle,Live,Grand Est
+86,Citroen,C3,2025,17900,12000,Hybride,Automatique,Feel Pack,Auvergne-Rhône-Alpes
+87,Citroen,C3,2026,22900,0,Electrique,Automatique,Max,Paris (75)
+88,Citroen,C3,2024,16500,22000,Diesel,Manuelle,Feel,Nouvelle-Aquitaine
+89,Citroen,C3,2025,19990,7500,Essence,Automatique,Shine Pack,Occitanie
+90,Citroen,C3,2023,12500,52000,Essence,Manuelle,You,Bretagne
+91,Renault,Captur,2024,18990,18000,Essence,Manuelle,Zen,PACA
+92,Renault,Captur,2025,25990,500,Hybride,Automatique,Esprit Alpine,Île-de-France
+93,Renault,Captur,2026,28900,0,Electrique,Automatique,Iconic,Normandie
+94,Renault,Captur,2023,16500,42000,Diesel,Manuelle,Intens,Occitanie
+95,Renault,Captur,2025,21900,9500,Essence,Automatique,R.S. Line,Grand Est
+96,Renault,Captur,2024,23900,11000,Hybride,Automatique,Esprit Alpine,Auvergne-Rhône-Alpes
+97,Renault,Captur,2025,27900,100,Essence,Automatique,Iconic,Paris (75)
+98,Renault,Captur,2023,14900,58000,Diesel,Automatique,Life,Nouvelle-Aquitaine
+99,Renault,Captur,2026,26900,2000,Hybride,Automatique,R.S. Line,Bretagne
+100,Renault,Captur,2024,19900,19500,Essence,Manuelle,Zen,Centre-Val de Loire
+101,Peugeot,2008,2024,18900,15000,Essence,Manuelle,Active Pack,Occitanie
+102,Peugeot,2008,2025,26990,1000,Hybride,Automatique,GT,Île-de-France
+103,Peugeot,2008,2026,29900,0,Electrique,Automatique,GT,Normandie
+104,Peugeot,2008,2023,16500,35000,Diesel,Manuelle,Allure,PACA
+105,Peugeot,2008,2025,22900,8500,Essence,Automatique,GT Line,Grand Est
+106,Peugeot,2008,2024,24900,12000,Hybride,Automatique,GT,Auvergne-Rhône-Alpes
+107,Peugeot,2008,2025,28900,200,Essence,Automatique,GT,Paris (75)
+108,Peugeot,2008,2023,15500,48000,Diesel,Automatique,Active Pack,Nouvelle-Aquitaine
+109,Peugeot,2008,2026,31900,0,Electrique,Automatique,GT Line,Bretagne
+110,Peugeot,2008,2024,19900,18500,Essence,Manuelle,Allure,Centre-Val de Loire
+111,Citroen,C4,2024,17990,22000,Essence,Manuelle,Feel,Occitanie
+112,Citroen,C4,2025,25990,800,Hybride,Automatique,Shine,Île-de-France
+113,Citroen,C4,2026,28900,0,Electrique,Automatique,Shine Pack,Normandie
+114,Citroen,C4,2023,15500,49000,Diesel,Manuelle,You,PACA
+115,Citroen,C4,2025,21900,12000,Essence,Automatique,Shine,Grand Est
+116,Citroen,C4,2024,23900,15000,Hybride,Automatique,Shine Pack,Auvergne-Rhône-Alpes
+117,Citroen,C4,2025,27900,500,Essence,Automatique,Shine,Paris (75)
+118,Citroen,C4,2023,14500,62000,Diesel,Automatique,Feel,Nouvelle-Aquitaine
+119,Citroen,C4,2026,29900,0,Electrique,Automatique,Shine,Bretagne
+120,Citroen,C4,2024,19990,19000,Essence,Manuelle,You,Centre-Val de Loire
+121,Renault,Megane E-Tech,2024,25990,16000,Electrique,Automatique,Equilibre,PACA
+122,Renault,Megane E-Tech,2025,31990,500,Electrique,Automatique,Iconic,Île-de-France
+123,Renault,Megane E-Tech,2026,34900,0,Electrique,Automatique,Esprit Alpine,Normandie
+124,Renault,Megane E-Tech,2023,22900,35000,Electrique,Automatique,Equilibre,Occitanie
+125,Renault,Megane E-Tech,2025,28990,8500,Electrique,Automatique,Techno,Grand Est
+126,Renault,Megane E-Tech,2024,29900,12000,Electrique,Automatique,Iconic,Auvergne-Rhône-Alpes
+127,Renault,Megane E-Tech,2025,33900,100,Electrique,Automatique,Esprit Alpine,Paris (75)
+128,Renault,Megane E-Tech,2023,21900,48000,Electrique,Automatique,Equilibre,Nouvelle-Aquitaine
+129,Renault,Megane E-Tech,2026,35900,0,Electrique,Automatique,Iconic,Bretagne
+130,Renault,Megane E-Tech,2024,26990,18000,Electrique,Automatique,Techno,Centre-Val de Loire
+131,Peugeot,308,2024,22990,18000,Essence,Manuelle,Allure,PACA
+132,Peugeot,308,2025,29990,1000,Hybride,Automatique,GT,Île-de-France
+133,Peugeot,308,2026,32900,0,Electrique,Automatique,GT,Normandie
+134,Peugeot,308,2023,19990,42000,Diesel,Manuelle,Active Pack,Occitanie
+135,Peugeot,308,2025,26990,9500,Essence,Automatique,GT Line,Grand Est
+136,Peugeot,308,2024,28900,14000,Hybride,Automatique,GT,Auvergne-Rhône-Alpes
+137,Peugeot,308,2025,31900,200,Essence,Automatique,GT,Paris (75)
+138,Peugeot,308,2023,18900,55000,Diesel,Automatique,Allure,Nouvelle-Aquitaine
+139,Peugeot,308,2026,34900,0,Electrique,Automatique,GT Line,Bretagne
+140,Peugeot,308,2024,23990,19500,Essence,Manuelle,Allure,Centre-Val de Loire
+141,Citroen,C5 Aircross,2024,25990,19000,Hybride,Automatique,Shine,PACA
+142,Citroen,C5 Aircross,2025,32990,800,Hybride,Automatique,Rivoli,Île-de-France
+143,Citroen,C5 Aircross,2026,35900,0,Electrique,Automatique,Shine Pack,Normandie
+144,Citroen,C5 Aircross,2023,22900,42000,Diesel,Manuelle,Feel,Occitanie
+145,Citroen,C5 Aircross,2025,28990,10000,Essence,Automatique,Shine,Grand Est
+146,Citroen,C5 Aircross,2024,30900,13000,Hybride,Automatique,Rivoli,Auvergne-Rhône-Alpes
+147,Citroen,C5 Aircross,2025,34900,300,Essence,Automatique,Shine Pack,Paris (75)
+148,Citroen,C5 Aircross,2023,21900,58000,Diesel,Automatique,Shine,Nouvelle-Aquitaine
+149,Citroen,C5 Aircross,2026,37900,0,Electrique,Automatique,Rivoli,Bretagne
+150,Citroen,C5 Aircross,2024,26990,20000,Hybride,Automatique,Feel,Centre-Val de Loire
+151,Renault,Talisman,2023,22990,49000,Diesel,Automatique,Initiale Paris,PACA
+152,Renault,Talisman,2024,27990,18000,Diesel,Automatique,Initiale Paris,Île-de-France
+153,Renault,Talisman,2025,31900,5000,Diesel,Automatique,Initiale Paris,Normandie
+154,Renault,Talisman,2023,20990,65000,Diesel,Automatique,Zen,Occitanie
+155,Renault,Talisman,2024,25990,22000,Diesel,Automatique,Initiale Paris,Grand Est
+156,Renault,Talisman,2023,19990,70000,Diesel,Automatique,Business,Auvergne-Rhône-Alpes
+157,Peugeot,508,2024,27990,15000,Diesel,Automatique,Allure,PACA
+158,Peugeot,508,2025,34990,1000,Hybride,Automatique,GT,Île-de-France
+159,Peugeot,508,2026,38900,0,Electrique,Automatique,GT,Normandie
+160,Peugeot,508,2023,24990,38000,Diesel,Automatique,Active Pack,Occitanie
+161,Peugeot,508,2025,31990,8500,Essence,Automatique,GT Line,Grand Est
+162,Peugeot,508,2024,33900,12000,Hybride,Automatique,GT,Auvergne-Rhône-Alpes
+163,Peugeot,508,2025,36900,200,Essence,Automatique,GT,Paris (75)
+164,Peugeot,508,2023,23900,52000,Diesel,Automatique,Allure,Nouvelle-Aquitaine
+165,Peugeot,508,2026,39900,0,Electrique,Automatique,GT Line,Bretagne
+166,Peugeot,508,2024,28990,17000,Diesel,Automatique,Allure,Centre-Val de Loire
+167,Citroen,C4 X,2024,22990,18000,Electrique,Automatique,Max,PACA
+168,Citroen,C4 X,2025,28990,800,Electrique,Automatique,Max,Île-de-France
+169,Citroen,C4 X,2026,31900,0,Electrique,Automatique,Max,Normandie
+170,Citroen,C4 X,2023,20990,42000,Electrique,Automatique,Max,Occitanie
+171,Citroen,C4 X,2025,25990,12000,Electrique,Automatique,Max,Grand Est
+172,Citroen,C4 X,2024,27900,15000,Electrique,Automatique,Max,Auvergne-Rhône-Alpes
+173,Citroen,C4 X,2025,29900,500,Electrique,Automatique,Max,Paris (75)
+174,Citroen,C4 X,2023,19990,58000,Electrique,Automatique,Max,Nouvelle-Aquitaine
+175,Citroen,C4 X,2026,32900,0,Electrique,Automatique,Max,Bretagne
+176,Citroen,C4 X,2024,23990,20000,Electrique,Automatique,Max,Centre-Val de Loire
+177,Renault,Kangoo,2024,25990,15000,Essence,Manuelle,Blue dCi,PACA
+178,Renault,Kangoo,2025,29990,1000,Essence,Automatique,Blue dCi,Île-de-France
+179,Renault,Kangoo,2026,32900,0,Electrique,Automatique,Maxi,Normandie
+180,Renault,Kangoo,2023,23990,38000,Diesel,Manuelle,Blue dCi,Occitanie
+181,Renault,Kangoo,2025,27990,9500,Essence,Manuelle,Blue dCi,Grand Est
+182,Renault,Kangoo,2024,28900,12000,Hybride,Automatique,Blue dCi,Auvergne-Rhône-Alpes
+183,Renault,Kangoo,2025,31900,300,Essence,Automatique,Maxi,Paris (75)
+184,Renault,Kangoo,2023,22900,52000,Diesel,Automatique,Blue dCi,Nouvelle-Aquitaine
+185,Renault,Kangoo,2026,34900,0,Electrique,Automatique,Maxi,Bretagne
+186,Renault,Kangoo,2024,26990,18000,Essence,Manuelle,Blue dCi,Centre-Val de Loire
+187,Peugeot,3008,2024,25990,19000,Diesel,Automatique,Allure,PACA
+188,Peugeot,3008,2025,33990,1000,Hybride,Automatique,GT,Île-de-France
+189,Peugeot,3008,2026,36900,0,Electrique,Automatique,GT,Normandie
+190,Peugeot,3008,2023,23990,45000,Diesel,Automatique,Active Pack,Occitanie
+191,Peugeot,3008,2025,30990,10000,Essence,Automatique,GT Line,Grand Est
+192,Peugeot,3008,2024,32900,14000,Hybride,Automatique,GT,Auvergne-Rhône-Alpes
+193,Peugeot,3008,2025,35900,500,Essence,Automatique,GT,Paris (75)
+194,Peugeot,3008,2023,22900,60000,Diesel,Automatique,Allure,Nouvelle-Aquitaine
+195,Peugeot,3008,2026,38900,0,Electrique,Automatique,GT Line,Bretagne
+196,Peugeot,3008,2024,27990,22000,Diesel,Automatique,Allure,Centre-Val de Loire
+197,Peugeot,508 SW,2024,29990,16000,Diesel,Automatique,GT Line,Occitanie
+198,Peugeot,508 SW,2025,35990,800,Hybride,Automatique,GT,Île-de-France
+199,Peugeot,508 SW,2026,39900,0,Electrique,Automatique,GT,Normandie
+200,Peugeot,508 SW,2023,26990,42000,Diesel,Automatique,Allure,PACA
