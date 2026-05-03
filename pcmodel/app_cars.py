@@ -249,8 +249,9 @@ class MainPage(tk.Frame):
         notebook = ttk.Notebook(self)
         notebook.pack(fill='both', expand=True, padx=20, pady=20)
         
-        self.eval_frame = tk.Frame(notebook, bg="white")
-        notebook.add(self.eval_frame, text="تقييم الخوارزميات 📊")
+        self.eval_scroll_tab = ScrollableFrame(notebook, bg_color="white")
+        notebook.add(self.eval_scroll_tab, text="تقييم الخوارزميات 📊")
+        self.eval_frame = self.eval_scroll_tab.scrollable_frame
         
         # Use ScrollableFrame for Prediction Tab to make it scrollable and responsive
         self.pred_scroll_tab = ScrollableFrame(notebook, bg_color="white")
@@ -267,12 +268,15 @@ class MainPage(tk.Frame):
         create_button(top_frame, text="بدء تقييم وتدريب الخوارزميات 🏁", command=self.run_evaluations_thread, bg=ACCENT_COLOR).pack()
         
         columns = ("Model", "RMSE_MAE")
-        self.tree = ttk.Treeview(self.eval_frame, columns=columns, show='headings')
+        self.tree = ttk.Treeview(self.eval_frame, columns=columns, show='headings', height=8)
         self.tree.heading("Model", text="اسم الخوارزمية (Model)")
         self.tree.heading("RMSE_MAE", text="الأخطاء (RMSE | MAE)")
-        self.tree.pack(fill='both', expand=True, padx=50, pady=10)
         
-        self.best_lbl = tk.Label(self.eval_frame, text="أفضل خوارزمية: لم يتم التقييم بعد ⛔", font=("Arial", 16, "bold"), bg="white", fg=TEXT_COLOR)
+        self.tree.column("Model", width=250, anchor="center")
+        self.tree.column("RMSE_MAE", width=450, anchor="center")
+        self.tree.pack(fill='x', padx=50, pady=10)
+        
+        self.best_lbl = tk.Label(self.eval_frame, text="أفضل خوارزمية: لم يتم التقييم بعد ⛔", font=("Arial", 13, "bold"), bg="white", fg=TEXT_COLOR, justify="center")
         self.best_lbl.pack(pady=20)
         
     def setup_pred_tab(self):
